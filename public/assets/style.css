@@ -1,0 +1,143 @@
+.h-font{
+    font-family: "Playwrite US Modern", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.mob-cat-link{
+    text-align: center;
+}
+
+.mob-cat-link:hover{
+    background-color: rgb(0, 100, 122);
+    transition: 0.4s;
+    border-radius: 0.3em;
+    color: orange !important;
+}
+
+.btn-viewAll{
+    background-color: #00546b;
+    border-color: #00546b;
+    color: #fff !important;
+}
+
+.btn-viewAll:hover {
+    background-color: #00546b;
+    border-color: #00546b;
+    color: #fff !important;
+}
+
+.btn-viewAll:focus,
+.btn-viewAll:active,
+.btn-viewAll.active,
+.btn-viewAll:focus-visible {
+    background-color: #00546b !important;
+    border-color: #00546b !important;
+    color: #fff !important;
+    box-shadow: none;
+}
+
+.btn-custom {
+    background-color: #00546b;
+    border-color: #00546b;
+    color: #fff;
+}
+    
+.btn-custom:hover {
+    background-color: #004a5a;
+    border-color: #004a5a;
+    color: #fff;
+}
+    
+.btn-custom:focus,
+.btn-custom:active,
+.btn-custom.active,
+.btn-custom:focus-visible {
+    background-color: #00546b !important;
+    border-color: #00546b !important;
+    color: #fff !important;
+    box-shadow: none;
+}
+
+
+.flip-single:hover img {
+    transform: rotateY(180deg);
+}
+
+.dropdown-icon {
+    font-size: 12px;
+    margin-left: 4px;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background: #0088aa;
+    padding: 10px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    min-width: 180px;
+    z-index: 1000;
+    border-radius: 4px;
+}
+
+.submenu a {
+    display: block;
+    padding: 8px 15px;
+    color: #ffffff;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.submenu a:hover {
+    background-color: #006682;
+    color: #fff;
+}
+
+/* Show submenu on hover */
+.nav-item:hover .submenu {
+    display: block;
+}
+
+/* Keep nav item positioned correctly */
+.nav-item {
+    position: relative;
+}
+
+
+
+
+
+
+.search-form {
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .search-form {
+        width: 100%;
+    }
+    .carousel-img {
+        height: 320px;
+    }
+}
+
+@media (min-width: 992px) {
+    .search-form {
+        max-width: 450px;
+    }
+    .carousel-img {
+        height: 380px;
+    }
+
+}
+
+@media (min-width: 1200px) {
+    .search-form {
+        max-width: 550px;
+    }
+    .carousel-img {
+        height: 500px;
+    }
+
+}
